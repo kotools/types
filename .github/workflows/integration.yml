@@ -6,6 +6,7 @@ on:
       - '**.api'
       - '**.kt'
       - '**.kts'
+      - .github/actions/**
       - .github/workflows/integration.yml
       - gradle/**
       - gradle.properties
@@ -18,6 +19,7 @@ on:
       - '**.api'
       - '**.kt'
       - '**.kts'
+      - .github/actions/**
       - .github/workflows/integration.yml
       - gradle/**
       - gradle.properties
